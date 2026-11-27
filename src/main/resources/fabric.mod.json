@@ -1,0 +1,48 @@
+{
+	"schemaVersion": 1,
+	"id": "bricks_and_beats",
+	"version": "${version}",
+	"name": "Bricks and Beats",
+	"description": "Музыкальные пластинки, TNT в печках, кирпичи, крюки, умные зомби и копатели, зачарования и многое другое.",
+	"authors": [
+		"Bricks and Beats"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/bricks_and_beats/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.bricksandbeats.BricksAndBeats",
+			{
+				"value": "com.bricksandbeats.BricksAndBeats",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			"com.example.bricksandbeats.BricksAndBeatsClient",
+			{
+				"value": "com.bricksandbeats.client.BricksAndBeatsClient",
+				"adapter": "kotlin"
+			}
+		],
+		"fabric-datagen": [
+			{
+				"value": "com.bricksandbeats.client.BricksAndBeatsDataGenerator",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	},
+	"mixins": [
+		"bricks_and_beats.mixins.json"
+	]
+}
